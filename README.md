@@ -1,2 +1,2 @@
 # budget_tracking
-https://budget_tracking.github.io/
+https://arthi-design.github.io/budget_tracking/
